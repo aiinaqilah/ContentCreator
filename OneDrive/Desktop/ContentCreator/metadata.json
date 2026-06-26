@@ -1,6 +1,0 @@
-{
-  "name": "CreatorSync Studio",
-  "description": "CreatorSync helps content creators stay ahead. Organize your past, predict your future by matching raw assets with live viral trends.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
